@@ -1,0 +1,7 @@
+{
+  "name": "yunmeng-legend-official-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "云梦传说官方产品网站",
+  "scripts": { "start": "npx serve .", "dev": "npx serve ." }
+}
